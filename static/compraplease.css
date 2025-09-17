@@ -1,0 +1,12 @@
+body{
+}
+ .primeiro{
+      background-color: pink;
+      text-align: center;
+      margin-left: 40px;
+      }
+ .segundo{
+      background-color: gray;
+      text-align: center;
+      margin-right: 20px;
+      }

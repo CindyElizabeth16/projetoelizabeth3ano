@@ -1,0 +1,31 @@
+body{
+      background-color: lightcyan;
+    }
+  .primeiro{
+    background-color: pink;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+
+  .segundo{
+    background-color: gray;
+    text-align: center;
+    font-size: 45px;
+
+   }
+
+    .first{
+        background-color: gray;
+        text-align: center;
+        }
+
+    .second{
+        background-color: pink;
+        text-align: center;
+        }
+
+    .um{
+        background-color:gray;
+        text-align: center;
+       }
