@@ -23,6 +23,8 @@ def verificar_convidado():
     else:
         return render_template('azaradinhos.html')
 
+    print()
+
 
 
 #executando o servidor
